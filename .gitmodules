@@ -1,0 +1,9 @@
+[submodule "diffbot"]
+	path = diffbot
+	url = git@github.com:ros-mobile-robots/diffbot.git
+[submodule "ardrone_autonomy"]
+	path = ardrone_autonomy
+	url = https://github.com/PXLRoboticsLab/ardrone_autonomy
+[submodule "ardrone_gazebo"]
+	path = ardrone_gazebo
+	url = https://github.com/PXLRoboticsLab/ardrone_gazebo
